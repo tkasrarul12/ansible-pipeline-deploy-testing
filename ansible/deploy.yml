@@ -1,0 +1,15 @@
+---
+- name: jenkins ansible netligent
+  hosts: all
+  become: ture
+
+  tasks: 
+    - name: docker con run
+      docker_container:
+           name: con1
+           image: nginx:alpine
+           tty: ture
+           state: started
+           ports:
+           - "80:80"
+           
