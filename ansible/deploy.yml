@@ -1,7 +1,7 @@
 ---
 - name: jenkins ansible netligent
   hosts: all
-  become: ture
+  become: true
 
   tasks: 
     - name: docker con run
