@@ -8,7 +8,7 @@
       docker_container:
            name: con1
            image: nginx:alpine
-           tty: ture
+           tty: true
            state: started
            ports:
            - "80:80"
