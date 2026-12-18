@@ -1,6 +1,6 @@
 ---
 - name: jenkins ansible netligent
-  hosts: all
+  hosts: worker
   become: true
 
   tasks: 
