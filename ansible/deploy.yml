@@ -4,12 +4,12 @@
   become: true
 
   tasks: 
-    - name: docker con run
+    - name: docker 
       docker_container:
            name: con1
            image: nginx:alpine
            tty: true
            state: started
            ports:
-           - "80:80"
+           - "8080:80"
            
